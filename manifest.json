@@ -1,20 +1,20 @@
 {
   "memberPricing": {
-    "version": "2026-11-10",
+    "version": "2026-11-30",
     "url": "member.json.gz",
-    "sha256": "fd7d4b8d9dfeca6aa56f651b643ba18545d8e0d1c2b42baaf2f4b53aa2b7745b",
-    "rows": 103
+    "sha256": "5261eab0faf2fe1044ab3a6ce5006e039d1abbf76e118d20db8214fdb0422883",
+    "rows": 105
   },
   "roamingPricing": {
-    "version": "2026-11-18",
+    "version": "2026-11-30",
     "url": "roaming.json.gz",
-    "sha256": "7b9525813a368330b0a830ad04a20c7230c65a0f7cb76001a120124a131a1c9a",
-    "rows": 3675
+    "sha256": "0d283a35207d386895f442efec74cb4ca3ef1d372a9c2cf324201cd233b3a835",
+    "rows": 3678
   },
   "stations": {
-    "version": "2026-11-18",
+    "version": "2026-11-30",
     "url": "stations.json.gz",
-    "sha256": "6c1ce52b80cd541e1030482349356a193366a84b11ee732c7674d07623f56bf0",
-    "rows": 100246
+    "sha256": "8ad529c16a8acbf8cc091448188ec239763e83870f1f6787207464cb36984d77",
+    "rows": 100633
   }
 }
