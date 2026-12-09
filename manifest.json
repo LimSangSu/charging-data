@@ -12,9 +12,9 @@
     "rows": 3692
   },
   "stations": {
-    "version": "2026-12-08",
+    "version": "2026-12-09",
     "url": "stations.json.gz",
-    "sha256": "f1bcfc0ddf11cea5e60e76b5ce0ab6a75eefe49c499f6e208863309a0803faf4",
-    "rows": 100826
+    "sha256": "1bec4c9fddba5765e115c8a52425b4eef0246ff4835110ef8bb571b6eaf09f64",
+    "rows": 100861
   }
 }
