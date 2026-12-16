@@ -1,21 +1,21 @@
 {
   "memberPricing": {
-    "version": "2026-11-30",
+    "version": "2026-12-16",
     "url": "member.json.gz",
-    "sha256": "5261eab0faf2fe1044ab3a6ce5006e039d1abbf76e118d20db8214fdb0422883",
-    "rows": 105
+    "sha256": "9a8bc71fe2ae9a2b6b723fc35c6aa4b3431777926502303d3b557c641281e93c",
+    "rows": 106
   },
   "roamingPricing": {
-    "version": "2026-12-04",
+    "version": "2026-12-16",
     "url": "roaming.json.gz",
-    "sha256": "ebacefc5ffc6fe884e13b2c029a4db9d96d7c9d55bcfd2fc152c24bde3974773",
-    "rows": 3692
+    "sha256": "a3c284bd407cf066863429fa87fcd03436915c6fb0a0fed4d90a08eba8eadab4",
+    "rows": 3697
   },
   "stations": {
-    "version": "2026-12-11",
+    "version": "2026-12-16",
     "url": "stations.json.gz",
-    "sha256": "bc29f2e469ff99ab21bbe77bbf815a7ca6ca086b208580d584dfc281520a8e6d",
-    "rows": 100850
+    "sha256": "5f4cc77c0dffe41ca6efaae57dc64a4699293c977a99e6eaa3de9774d8e5aa06",
+    "rows": 100861
   },
   "tollFares": {
     "rows": 298741,
