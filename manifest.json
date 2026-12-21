@@ -12,10 +12,10 @@
     "rows": 3695
   },
   "stations": {
-    "version": "2026-12-18",
+    "version": "2026-12-21",
     "url": "stations.json.gz",
-    "sha256": "ade9161ef9e80ef62e775eb8bff05afdc7ee35ccab957660bbf4e73a79c88166",
-    "rows": 100861
+    "sha256": "f04d44243c8ebd8bbd1f13e5d21ef556dbb38eef58298ada79df1a3e42fdb352",
+    "rows": 100878
   },
   "tollFares": {
     "rows": 298741,
